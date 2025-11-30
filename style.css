@@ -1,0 +1,70 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.playerOneconsole {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  row-gap: 20px;
+  background-color: rgb(56, 56, 77);
+  padding: 100px;
+  color: white;
+  border-radius: 10px;
+}
+.playerOneError {
+  color: red;
+  display: none;
+}
+
+#playeroneinput {
+  padding: 10px;
+  border-radius: 10px;
+}
+
+#button {
+  padding: 10px 40px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.playerTwoWrapper {
+  display: none;
+}
+
+.playerTwoConsole {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  row-gap: 20px;
+  background-color: rgb(104, 104, 223);
+  padding: 100px;
+  color: rgb(196, 152, 152);
+  border-radius: 10px;
+}
+
+.playerTwoError {
+  color: rgb(198, 39, 39);
+  display: none;
+}
+
+#playertwoinput {
+  padding: 10px;
+  border-radius: 10px;
+}
+
+#guessbutton {
+  padding: 10px 40px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.playAgain {
+  padding: 10px 40px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: none;
+}
